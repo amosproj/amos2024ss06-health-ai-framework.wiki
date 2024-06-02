@@ -1,6 +1,6 @@
 ## Contents
 
 - [Home](Home)
-- [Design](Design-Documentation)
-- [User](User-Documentation)
+- [Design Documentation](Design-Documentation)
+- [User Documentation](User-Documentation)
 - [Build/Deploy](Build/Deploy-Documentation)
