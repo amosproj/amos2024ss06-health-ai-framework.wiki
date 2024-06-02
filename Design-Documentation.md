@@ -41,6 +41,15 @@ We are adapting a [Google Cloud](https://cloud.google.com/?hl=en) solution to wo
 ## App System Architecture
 ![System Architecture APP](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/75cd0e8e-1360-43a1-bc9e-a5e6bd8c5e89)
 
+1. The Authentication Module interacts with the Authentication Server to verify user credentials and manage sessions.
+2. Users interact with the React Native app, triggering actions like querying the RAG system.
+3. The Frontend (Networking Layer) sends requests to the Backend via HTTP.
+4. Data Processing:
+    * The LangChain Processor first interacts with the Retrieval Engine to fetch relevant documents from the Document Store.
+    * A new prompt will be created with the fetched documents and passed to the LLM.
+    * (The response and possibly the retrieved documents are stored in Storage  as needed.)
+5. (Processed data and model outputs are stored in the Storage.)
+6. Generated responses are sent back to the frontend  via HTTP.
 
 ## Initial App Wireframes
 ![1-4wireframes](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/8790d53a-fd08-438c-adaf-62aedc100b8d)
