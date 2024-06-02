@@ -43,6 +43,3 @@ We are adapting a [Google Cloud](https://cloud.google.com/?hl=en) solution to wo
 
 ## Initial App Wireframes
 
-<embed src="https://github.com/user-attachments/files/15525542/Frontend.Wireframe.pdf" width="100%" height="600px" />
-
-[Frontend Wireframe.pdf](https://github.com/user-attachments/files/15525542/Frontend.Wireframe.pdf)
