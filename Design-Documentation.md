@@ -39,4 +39,5 @@ We use the computing resources of the [FAU HPC](https://hpc.fau.de/) to scrape d
 We are adapting a [Google Cloud](https://cloud.google.com/?hl=en) solution to work with our embeddings database for the RAG Generator which is currently being implemented.
 
 ### Initial App Wireframes
-[Link to PDF](https://github.com/amosproj/amos2024ss06-health-ai-framework/blob/main/Documentation/Frontend%20Wireframe.pdf)
+<embed src="https://github.com/amosproj/amos2024ss06-health-ai-framework/blob/main/Documentation/Frontend%20Wireframe.pdf" width="100%" height="600px" />
+
