@@ -38,7 +38,7 @@ We use the [LangChain](https://python.langchain.com/v0.2/docs/introduction/) fra
 We use the computing resources of the [FAU HPC](https://hpc.fau.de/) to scrape data and store it. This data will be fed to LLMs later in the development.
 We are adapting a [Google Cloud](https://cloud.google.com/?hl=en) solution to work with our embeddings database for the RAG Generator which is currently being implemented.
 
-## System Architecture
+## App System Architecture
 ![System Architecture APP](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/75cd0e8e-1360-43a1-bc9e-a5e6bd8c5e89)
 
 ## Initial App Wireframes
