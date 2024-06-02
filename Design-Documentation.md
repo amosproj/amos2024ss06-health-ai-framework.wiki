@@ -42,4 +42,6 @@ We are adapting a [Google Cloud](https://cloud.google.com/?hl=en) solution to wo
 ![System Architecture APP](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/75cd0e8e-1360-43a1-bc9e-a5e6bd8c5e89)
 
 ## Initial App Wireframes
+![1-4wireframes](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/8790d53a-fd08-438c-adaf-62aedc100b8d)
+![5-7wireframes](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/e35cdd43-44af-4cd2-8271-023f10b7c6f0)
 
