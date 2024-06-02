@@ -1,4 +1,4 @@
-# Build/Deploy Documentation
+# Build Documentation
 ## Clone
 First, the project needs to be downloaded to your local machine. You can clone the repository from [Github](https://github.com/amosproj/amos2024ss06-health-ai-framework) either by using an HTTPS or SSH link.
 
