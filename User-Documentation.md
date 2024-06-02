@@ -58,7 +58,7 @@ pdm run-orchestrator
 The data will be stored in the ```data/``` directory. For example for youtube scraped data, you can find the scraped data under ```data/youtube/raw/```. Unique ids of scraped youtube videos are stored in the file ```data/youtube/index.json```.
 
 ## Environment Variables
-API keys and other sensitive information cannot be stored in the public code repository. When running the application for the first time, the user will be prompted to provide these values. The environment setup script ensures these values are stored in a ```.env``` file. The data acquisition pipeline only requires the ```YOUTUBE_DATA_API_V3``` key. We obtained some of these keys from our industry partner.
+API keys and other sensitive information cannot be stored in the public code repository. When running the application for the first time, the user will be prompted to provide these values. The environment setup script ensures these values are stored in a ```.env``` file. The data acquisition pipeline only requires the ```YOUTUBE_DATA_API_V3``` key. We obtained these keys from our industry partner.
 
 ```plaintext
 YOUTUBE_DATA_API_V3=""
