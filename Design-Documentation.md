@@ -3,7 +3,7 @@
 The “Ailixir” project is a framework that utilises Large Language Models (LLMs) to develop customised AI agents tailored to various domains (e.g., medical, business, biology).
 These agents can communicate via text and voice, adapt to user input and refine interactions over time. They are based on handpicked content sources (e.g. youtube videos, scientific papers), from which information is retrieved to customise the LLM.
 
-## Code Components (System Architecture)
+## System Architecture
 
 <img width="4169" alt="System Architecture" src="https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/70521773/67d1f947-8b68-4659-91ae-da456927342d">
 
@@ -38,7 +38,10 @@ We use the [LangChain](https://python.langchain.com/v0.2/docs/introduction/) fra
 We use the computing resources of the [FAU HPC](https://hpc.fau.de/) to scrape data and store it. This data will be fed to LLMs later in the development.
 We are adapting a [Google Cloud](https://cloud.google.com/?hl=en) solution to work with our embeddings database for the RAG Generator which is currently being implemented.
 
-### Initial App Wireframes
+## Frontend and Backend
 ![System Architecture APP](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/75cd0e8e-1360-43a1-bc9e-a5e6bd8c5e89)
+
+## Initial App Wireframes
+
 
 
