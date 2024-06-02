@@ -2,5 +2,5 @@
 
 - [Home](Home)
 - [Design Documentation](Design-Documentation)
-- [Build/Deploy](Build/Deploy-Documentation)
+- [Build Documentation](Build-Documentation)
 - [User Documentation](User-Documentation)
