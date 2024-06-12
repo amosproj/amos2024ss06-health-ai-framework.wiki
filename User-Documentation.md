@@ -84,3 +84,16 @@ pdm scrape-archive
 # Scrape NutritionFacts
 pdm scrape-nutritionfacts
 ```
+
+## Application
+### Navigation Drawer
+A user can open drawer by an icon in the left top corner or by sliding from left side. Then the user can find a previous chat by typing in the textfield, or look in 'Recent Chats'. The user can also switch between specific BOT configuration, but this functionality might not be integrated in the future. Last but not least the user can see his login name in the left bottom corner of the drawer and can also either access profile setting by clicking a 'User' icon or log out out of the app using a 'Logout' icon.
+
+![153_drawer_navigation](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/d99b7a1d-937a-41cd-abff-18f92fe8d3f5)
+
+### Chat Screen
+A user can click in the textfield on the Chat Screen to access keyboard. After writing message and hit a 'Enter' button, the message is sent and displayed in the screen with lila color on the right side. Reply from our AI-Agent has grey color and is located on the right side.
+
+![154_chat](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/a8c379b3-a774-4891-80f6-95daa9cd72e6)
+
+
