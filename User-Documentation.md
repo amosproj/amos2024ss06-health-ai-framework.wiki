@@ -96,4 +96,9 @@ A user can click in the textfield on the Chat Screen to access keyboard. After w
 
 ![154_chat](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/a8c379b3-a774-4891-80f6-95daa9cd72e6)
 
+### Dropdown for conversation options
+A user have and opportunity to choose which AI model will be used by selecting one of the option of the dropdown. Next to it there is also a button for downloading selected chat history into 'txt' format. 
+![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/6d12d59b-b5ba-4b76-a865-ad492251eff4)
+
+
 
