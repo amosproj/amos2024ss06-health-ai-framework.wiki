@@ -16,6 +16,8 @@ yarn
 ```
 This will also download the [expo](https://expo.dev/) framework which we use to deploy and run the app.
 
+- Make sure that you have no previous installation of `node_modules` in your root directory from other tools like `npm` before running `yarn`. This might interfere with yarn. 
+
 ## Install the App on Your Phone
 
 You can either execute the app on your personal phone or an emulator. The following steps will require access to a development build. Ask one of the friendly developers of this repository :).
@@ -34,7 +36,8 @@ On the left side, navigate to `Builds`. Click on the topmost build. Now click on
 
 ![Install Build](https://github.com/amosproj/amos2024ss06-health-ai-framework/blob/main/Documentation/WikiPages/download_build.png)
 
-Scan the showing QR-code with your device, et voilà, it will install the development build on your device. Alternatively, if you want to use an **emulator**, click on the three dots to the right and download the build on your computer. Once you have the emulator running, drag the donwloaded build file on your emulator.
+- Scan the showing QR-code with your device, et voilà, it will install the development build on your device. 
+- Alternatively, if you want to use an **emulator**, click on the three dots to the right and download the build on your computer. Once you have the emulator running, drag and drop the downloaded build file on your emulator.
 
 
 
