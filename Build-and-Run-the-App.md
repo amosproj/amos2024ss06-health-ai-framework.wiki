@@ -26,15 +26,15 @@ You can either execute the app on your personal phone or an emulator. The follow
 
 To download a development build, sign into your expo account [here](https://expo.dev/). Click on the `amos-health-ai-framework` organization.
 
-![Organization Selection](https://github.com/amosproj/amos2024ss06-health-ai-framework/blob/main/Documentation/WikiPages/expo_select_organisation.png)
+![Organization Selection Image](https://github.com/amosproj/amos2024ss06-health-ai-framework/blob/main/Documentation/WikiPages/BuildnRunExpoApp/expo_select_organisation.png)
 
 Now, click on the `AiLixir` project.
 
-![Project Selection](https://github.com/amosproj/amos2024ss06-health-ai-framework/blob/main/Documentation/WikiPages/ailixir_project.png)
+![Project Selection Image](https://github.com/amosproj/amos2024ss06-health-ai-framework/blob/main/Documentation/WikiPages/BuildnRunExpoApp/ailixir_project.png)
 
 On the left side, navigate to `Builds`. Click on the topmost build. Now click on `Install`.
 
-![Install Build](https://github.com/amosproj/amos2024ss06-health-ai-framework/blob/main/Documentation/WikiPages/download_build.png)
+![Install Build Image](https://github.com/amosproj/amos2024ss06-health-ai-framework/blob/main/Documentation/WikiPages/BuildnRunExpoApp/download_build.png)
 
 - Scan the showing QR-code with your device, et voilà, it will install the development build on your device. 
 - Alternatively, if you want to use an **emulator**, click on the three dots to the right and download the build on your computer. Once you have the emulator running, drag and drop the downloaded build file on your emulator.
@@ -55,7 +55,7 @@ yarn start
 
 It should say `Using development build`, otherwise press `'s'`.
 
-![Using development build](https://github.com/amosproj/amos2024ss06-health-ai-framework/blob/main/Documentation/WikiPages/using_development_build.png)
+![Using development build Image](https://github.com/amosproj/amos2024ss06-health-ai-framework/blob/main/Documentation/WikiPages/BuildnRunExpoApp/using_development_build.png)
 
 Now on your device, scan the QR code. If you are using an emulator you can instead press `'a'`.
 
