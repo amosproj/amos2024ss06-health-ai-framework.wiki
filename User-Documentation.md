@@ -88,15 +88,17 @@ pdm scrape-nutritionfacts
 ## Application
 ### Navigation Drawer
 A user can open drawer by an icon in the left top corner or by sliding from left side. Then the user can find a previous chat by typing in the textfield, or look in 'Recent Chats'. The user can also switch between specific BOT configuration, but this functionality might not be integrated in the future. Last but not least the user can see his login name in the left bottom corner of the drawer and can also either access profile setting by clicking a 'User' icon or log out out of the app using a 'Logout' icon.
-![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/d5e6d315-fb16-44cd-a94e-17498ebf9bbc)
 
+![Screenshot from 2024-06-26 12-43-57](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/6f69851b-c0ff-4695-8fca-3d4c8f66790e)
 
 ### Chat Screen
 A user can click in the textfield on the Chat Screen to access keyboard. After writing message and hit a 'Enter' button, the message is sent and displayed in the screen with lila color on the right side. Reply from our AI-Agent has grey color and is located on the right side.
+
 ![Screenshot from 2024-06-26 12-41-11](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/f2c6c01c-d961-4f42-b665-555c2aec4394)
 
 ### Dropdown for LLMs options
 A user have and opportunity to choose which AI models will be used by selecting one of the option of the dropdown. Next to it there is also a button for downloading selected chat history into 'txt' format.
+
 ![Screenshot from 2024-06-26 12-41-04](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/443661b3-fdf6-4b39-b908-8d25bb4e1fe7)
 
 
