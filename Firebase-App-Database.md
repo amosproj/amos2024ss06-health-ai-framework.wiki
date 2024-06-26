@@ -43,4 +43,4 @@ Right now, a chat contains a `conversation` array, `createdAt` timestamp, `model
 
 For usage of the stored data in react native, you can for example take a look at the `src/frontend/hooks/` directory where different hooks for retrieving chat data are already implemented.
 
-For documentation about how to retrieve data from the firebase in React Native on a more granular level, see for example the documentation of [react-native-firebse](https://rnfirebase.io/).
+For documentation about how to retrieve data from the firebase in React Native on a more granular level, see for example the documentation of [react-native-firebase](https://rnfirebase.io/).
