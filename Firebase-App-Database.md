@@ -41,6 +41,29 @@ Right now, a chat contains a `conversation` array, `createdAt` timestamp, `model
 
 ## React Native API
 
-For usage of the stored data in react native, you can for example take a look at the `src/frontend/hooks/` directory where different hooks for retrieving chat data are already implemented.
+For usage of the stored data in react native, you can for example take a look at the `src/frontend/hooks/` directory where different hooks for retrieving chat data are already implemented. For example:
+
+- `useGetAllChat` returns `{ chats: Chat[], status: string, error: Error } ` a list of all stored chats for the logged in user, the status of retrieval and an error object
+```javascript
+type Chat = {
+  id?: string;
+  title: string;
+  createdAt: Timestamp;
+  model: string[];
+  conversation: string[];
+};
+```
+- `useActiveChatId` can be used to retrieve the current (or last) selected chat by the user. The active chat can also be changed via this hook. Example usage:
+```javascript
+const { activeChatId, setActiveChatId } = useActiveChatId();
+useEffect(() => {
+  setActiveChatId(id)
+}, [condition]);
+```
+similar hooks exist for
+- `useDeleteChat` delete a chat by chat id
+- `useGetChat` get one single chat by chat id
+- `useUpdateChat` overwrite the stored content of a chat with specified id
+- `useLLMs` retrieve active LLMs for the current active (or selected) chat or toggle LLMs on or off. At least one LLM should be on
 
 For documentation about how to retrieve data from the firebase in React Native on a more granular level, see for example the documentation of [react-native-firebase](https://rnfirebase.io/).
