@@ -55,7 +55,9 @@ type Chat = {
 ```
 - `useActiveChatId` can be used to retrieve the current (or last) selected chat by the user. The active chat can also be changed via this hook. Example usage:
 ```javascript
+// access the hook
 const { activeChatId, setActiveChatId } = useActiveChatId();
+// change active id
 useEffect(() => {
   setActiveChatId(id)
 }, [condition]);
