@@ -102,8 +102,10 @@ A user have and opportunity to choose which AI models will be used by selecting 
 ![Screenshot from 2024-06-26 12-41-04](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/443661b3-fdf6-4b39-b908-8d25bb4e1fe7)
 
 ### Voice Input and Output
-In the chat interface, users can push and hold the microphone icon to record a voice message which will consecutively be transcribed to text. While pushing the button the icon changes color. Next to the LLMs responses the user can push a button to get the message content read out by a synthetic voice (with valley girl pronounciation):
-![grafik](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/152410869/22b86d58-4b7e-4277-b3e1-de646082a505)
+In the chat interface, users can push and hold the microphone icon to record a voice message which will consecutively be transcribed to text. While pushing the button the icon changes color. Next to the LLMs responses the user can push a button to get the message content read out by a synthetic voice (with valley girl pronounciation). Upon typing the microphone icon changes to the paper plane icon:
+![grafik](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/152410869/26c44054-f006-4d27-95fd-a10aa88894b7) 
+![grafik](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/152410869/994942f5-a627-4aaf-ba69-a0c0033f7de9)
+
 
 
 
