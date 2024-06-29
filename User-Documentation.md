@@ -101,6 +101,11 @@ A user have and opportunity to choose which AI models will be used by selecting 
 
 ![Screenshot from 2024-06-26 12-41-04](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/443661b3-fdf6-4b39-b908-8d25bb4e1fe7)
 
+### Voice Input and Output
+Text
+
+
+
 
 
 
