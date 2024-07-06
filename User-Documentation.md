@@ -107,7 +107,14 @@ After downloading the file should be renamed to ```credentials.json``` and paste
 
 ![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/0987670d-d3f5-4700-8e57-af29fced7d83)
 
-Now let's get to the google file itself. After clicking the following link for the first time, some developer / owner should approve the editing of the Initalisation [Document](https://docs.google.com/document/d/1xrfrwyRCTrxiCupiKSSFgKUxiCTXgr45gPJYybnY23w/edit) 
+Now let's get to the google file itself. After clicking the following link for the first time, some developer / owner should approve the editing of the [Initalisation Document](https://docs.google.com/document/d/1xrfrwyRCTrxiCupiKSSFgKUxiCTXgr45gPJYybnY23w/edit). The document then should look like this.
+
+![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/bc542d8e-abd4-4770-8d34-0d0c680bf695)
+
+After writing the basic prompt and some additional context the new info can be uploaded into our LLM using following python command in the root of our project:
+```bash
+pdm google-docs
+```
 
 
 ## Application
