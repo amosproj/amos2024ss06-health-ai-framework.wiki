@@ -99,7 +99,7 @@ pdm scrape-nutritionfacts
 ```
 
 ### Initialization Prompt (GDocs)
-In order to deploying various instances of the app to perform as different types of agents, we can edit Google Document and one Python script to access the new background info to our LLM. To do so we first need to download a new Google ```Drive Fetching Credentials``` from Google Console by clicking on the download icon.
+In order to deploying various instances of the app to perform as different types of agents, we can edit Google Document and one Python script to access the new background info to our LLM. To do so we first need to download a new Google [Drive Fetching Credentials](https://console.cloud.google.com/apis/credentials?project=amos-agent-framework) from Google Console by clicking on the download icon.
 
 ![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/5704d448-9f29-42df-8e47-d4c6da7c6dab)
 
@@ -107,11 +107,11 @@ After downloading the file should be renamed to ```credentials.json``` and paste
 
 ![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/0987670d-d3f5-4700-8e57-af29fced7d83)
 
-Now let's get to the google file itself. After clicking the following link for the first time, some developer / owner should approve the editing of the [Initalisation Document](https://docs.google.com/document/d/1xrfrwyRCTrxiCupiKSSFgKUxiCTXgr45gPJYybnY23w/edit). The document then should look like this.
+Now let's get to the google file itself. After clicking the following link for the first time, some developer / owner should approve the editing of the [Initalisation Document](https://www.youtube.com/watch?v=dQw4w9WgXcQ). The document then should look like this.
 
 ![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/bc542d8e-abd4-4770-8d34-0d0c680bf695)
 
-After writing the basic prompt and some additional context the new info can be uploaded into our LLM using following python command in the root of our project:
+After writing the basic prompt and some additional context the new info can be uploaded into our LLM using following python command in the root of our project. The result is save in the folder ```/data/google_docs_content.txt```.
 ```bash
 pdm google-docs
 ```
