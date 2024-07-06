@@ -64,8 +64,18 @@ API keys and other sensitive information cannot be stored in the public code rep
 YOUTUBE_DATA_API_V3=""
 GOOGLE_GEMINI_API=""
 OPEN_AI_API=""
+ASTRA_DB_API_ENDPOINT=""
 ASTRA_DB_TOKEN=""
-ASTRA_DB_URL=""
+ASTRA_DB_NAMESPACE=""
+ASTRA_DB_COLLECTION=""
+FIREBASE_API_KEY=""
+FIREBASE_AUTH_DOMAIN=""
+FIREBASE_PROJECT_ID=""
+FIREBASE_STORAGE_BUCKET=""
+FIREBASE_MESSAGING_SENDER_ID=""
+FIREBASE_APP_ID=""
+FIREBASE_MEASUREMENT_ID=""
+GOOGLE_AUTH_CLIENT_ID=""
 ```
 
 ## Additional Commands
@@ -84,6 +94,11 @@ pdm scrape-archive
 # Scrape NutritionFacts
 pdm scrape-nutritionfacts
 ```
+
+## Initialization Prompt (GDocs)
+In order to deploying various instances of the app to perform as different types of agents, we can edit Google Document and one Python script to access the new background info to our LLM. To do so we first need to download a new Google ```Drive Fetching Credentials``` from Google Console by clicking on the download icon.
+![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/5704d448-9f29-42df-8e47-d4c6da7c6dab)
+
 
 ## Application
 ### Navigation Drawer
