@@ -116,7 +116,6 @@ After writing the basic prompt and some additional context the new info can be u
 pdm google-docs
 ```
 
-
 ## Application
 ### Navigation Drawer
 A user can open drawer by an icon in the left top corner or by sliding from left side. Then the user can find a previous chat by typing in the textfield, or look in 'Recent Chats'. The user can also switch between specific BOT configuration, but this functionality might not be integrated in the future. Last but not least the user can see his login name in the left bottom corner of the drawer and can also either access profile setting by clicking a 'User' icon or log out out of the app using a 'Logout' icon.
