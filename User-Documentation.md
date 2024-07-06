@@ -100,10 +100,14 @@ pdm scrape-nutritionfacts
 
 ### Initialization Prompt (GDocs)
 In order to deploying various instances of the app to perform as different types of agents, we can edit Google Document and one Python script to access the new background info to our LLM. To do so we first need to download a new Google ```Drive Fetching Credentials``` from Google Console by clicking on the download icon.
+
 ![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/5704d448-9f29-42df-8e47-d4c6da7c6dab)
 
 After downloading the file should be renamed to ```credentials.json``` and pasted to the root of the project.
+
 ![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/0987670d-d3f5-4700-8e57-af29fced7d83)
+
+Now let's get to the google file itself. After clicking the following link for the first time, some developer / owner should approve the editing of the Initalisation Document: [Initialization Document](https://docs.google.com/document/d/1xrfrwyRCTrxiCupiKSSFgKUxiCTXgr45gPJYybnY23w/edit) 
 
 
 
