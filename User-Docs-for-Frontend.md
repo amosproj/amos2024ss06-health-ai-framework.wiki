@@ -26,14 +26,15 @@ Prompts will be sent to all LLMs that were selected in the Dropdown. You can see
 ### Saving Chat
 A user has also opportunity to save the chat directly into the device in ```.txt``` format. After clicking on the save icon in the right upper corner the chat is saved into ```Downloads``` folder on the device and also copied to the clipboard. Outputed text includes some basic info about the conversation and also questions and answers itself.
 
-![Screenshot from 2024-07-01 18-28-51](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/3636df83-9957-4c73-9339-6c7f1533b24f)
-![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/f2d14de2-b64e-4650-81f1-f9f6564444ab)
+![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/3f7fd3c6-885d-4d0b-9e33-7a52bfe329a4)
+![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/16b336c5-c760-4505-8804-6ea01b73b4d9)
 
 ### Voice Input and Output
 In the chat interface, users can push and hold the microphone icon to record a voice message which will consecutively be transcribed to text. While pushing the button the icon changes color. Next to the LLMs responses the user can push a button to get the message content read out by a synthetic voice (with valley girl prosody). Upon typing the microphone icon changes to the paper plane icon:
 
-![grafik](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/152410869/26c44054-f006-4d27-95fd-a10aa88894b7) 
-![grafik](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/152410869/994942f5-a627-4aaf-ba69-a0c0033f7de9)
+![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/b241bde8-a2b6-400d-9c64-6d0041c33879)
+![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/2eb5adc6-3f26-4352-834e-a515caccc75d)
+
 
 
 
