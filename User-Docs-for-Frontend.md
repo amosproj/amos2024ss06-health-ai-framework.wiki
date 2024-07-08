@@ -4,17 +4,17 @@
 ### Navigation Drawer
 A user can open drawer by an icon in the left top corner or by sliding from left side. Then the user can find a previous chat by typing in the textfield, or look in 'Recent Chats'. The user can also switch between specific BOT configuration, but this functionality might not be integrated in the future. Last but not least the user can see his login name in the left bottom corner of the drawer and can also either access profile setting by clicking a 'User' icon or log out out of the app using a 'Logout' icon.
 
-![Screenshot from 2024-06-26 12-43-57](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/6f69851b-c0ff-4695-8fca-3d4c8f66790e)
+![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/b9957c07-13b8-407c-b273-49b416a9c73a)
 
 ### Chat Screen
 A user can click in the textfield on the Chat Screen to access keyboard. After writing message and hit a 'Enter' button, the message is sent and displayed in the screen with lila color on the right side. Reply from our AI-Agent has grey color and is located on the right side.
 
-![Screenshot from 2024-06-26 12-41-11](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/f2c6c01c-d961-4f42-b665-555c2aec4394)
+![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/fdb0c7c8-f814-4701-9772-678314da48a8)
 
 ### Dropdown for LLMs options
-A user can choose which AI models will be used for generating answers by selecting one or multiple of the options in the dropdown. 
+A user can choose which AI models will be used for generating answers by selecting one or multiple of the options in the dropdown. At least one LLM model needs to be selected. If one is selected, its name is then displayed in the button text. If more are selected, number of LLMs is showed to the user.
 
-![Screenshot from 2024-06-26 12-41-04](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/443661b3-fdf6-4b39-b908-8d25bb4e1fe7)
+![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/2caf294d-0f4d-4e2f-8dae-8b49c2de5808)
 
 ### Chatting with multiple LLMs
 
