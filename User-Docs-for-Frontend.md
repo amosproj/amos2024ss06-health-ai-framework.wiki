@@ -32,7 +32,7 @@ A user has also opportunity to save the chat directly into the device in ```.txt
 ### Voice Input and Output
 In the chat interface, users can push and hold the microphone icon to record a voice message which will consecutively be transcribed to text. While pushing the button the icon changes color. Next to the LLMs responses the user can push a button to get the message content read out by a synthetic voice (with valley girl prosody). Upon typing the microphone icon changes to the paper plane icon:
 
-![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/b241bde8-a2b6-400d-9c64-6d0041c33879)
+![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/1a6cd8b4-769c-43d3-94c1-b47d940996ad)
 ![image](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/2eb5adc6-3f26-4352-834e-a515caccc75d)
 
 
