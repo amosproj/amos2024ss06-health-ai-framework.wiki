@@ -27,7 +27,7 @@ Here is the list of available data scraping targets with example usage:
 # Without any parameters, it scrapes from allrecipes.com
 AllRecipesTarget()
 # The first argument specifies which keywords to look for
-# and the second one limits the number of results for each keyword
+# and the second one limits the number of results for a set of keywords
 ArchiveTarget(keywords=['nutrition', 'health'], max_results=1)
 # The first parameter is the base URL link for scraping, don’t change it
 # and the second one limits the number of podcasts to be retrieved
@@ -97,6 +97,7 @@ pdm scrape-archive
 # Scrape NutritionFacts
 pdm scrape-nutritionfacts
 ```
+These commands will execute the code found in `main.py` for each respective scraper. You can customise and try out code for the different scrapers there.
 
 ## Initialization Prompt (GDocs)
 In order to deploying various instances of the app to perform as different types of agents, we can edit Google Document and one Python script to access the new background info to our LLM. To do so we first need to download a new Google [Drive Fetching Credentials](https://console.cloud.google.com/apis/credentials?project=amos-agent-framework) from Google Console by clicking on the download icon.
