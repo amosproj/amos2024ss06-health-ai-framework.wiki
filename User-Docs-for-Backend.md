@@ -97,7 +97,7 @@ pdm scrape-archive
 # Scrape NutritionFacts
 pdm scrape-nutritionfacts
 ```
-These commands will execute the code found in `main.py` for each respective scraper. You can customise and try out code for the different scrapers there.
+These commands will execute the code found in `main.py` for each respective scraper (e.g. `src/backend/Scrapers/Archive/main.py`). You can customise and try out code for the different scrapers there.
 
 ## Initialization Prompt (GDocs)
 In order to deploying various instances of the app to perform as different types of agents, we can edit Google Document and one Python script to access the new background info to our LLM. To do so we first need to download a new Google [Drive Fetching Credentials](https://console.cloud.google.com/apis/credentials?project=amos-agent-framework) from Google Console by clicking on the download icon.
