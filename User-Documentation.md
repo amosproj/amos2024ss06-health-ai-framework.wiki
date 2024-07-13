@@ -1,4 +1,4 @@
-# User Docs for Frontend
+# User Documentation
 
 ## Application
 ### Navigation Drawer
