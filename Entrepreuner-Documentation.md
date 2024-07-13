@@ -1,4 +1,4 @@
-# User Docs for Backend
+# Entrepreuner Documentation
 
 ## Usage
 To use the Ailixir application, you first need to specify input sources to scrape data from. A ```config.json``` file will be generated from them. Then, we start the data acquisition pipeline by executing the orchestrator component, which manages this process. Ensure that the specified data sources are accessible (free to use), as they significantly impact the AI's data quality and overall performance.
