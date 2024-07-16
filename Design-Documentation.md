@@ -5,7 +5,7 @@ These agents can communicate via text and voice, adapt to user input and refine 
 
 ## Code Components
 
-<img width="4169" alt="System Architecture" src="https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/70521773/67d1f947-8b68-4659-91ae-da456927342d">
+<img width="1555" alt="System Architecture" src="https://github.com/user-attachments/assets/84e86f00-7e27-4821-a186-061aad34c3a0">
 
 ### App (Frontend)
 The user provides a set of input sources and/or a set of user-specific parameters to configure the data pipeline. The actual information from these input sources (e.g. youtube video, scientific paper, ...) will then be retrieved in the data pipeline components to later feed the customised AI agent. When the agent has been generated, a user can have a conversation with the agent through a chat or voice interface. The app frontend has not been implemented this far into the project.
@@ -40,6 +40,7 @@ We are adapting a [Google Cloud](https://cloud.google.com/?hl=en) solution to wo
 
 ## App System Architecture
 ![System Architecture APP](https://github.com/amosproj/amos2024ss06-health-ai-framework/assets/72818751/75cd0e8e-1360-43a1-bc9e-a5e6bd8c5e89)
+
 
 1. The Authentication Module interacts with the Authentication Server to verify user credentials and manage sessions.
 2. Users interact with the React Native app, triggering actions like querying the RAG system.
