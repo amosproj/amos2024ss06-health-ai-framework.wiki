@@ -116,7 +116,7 @@ After writing the basic prompt and some additional context the new info can be u
 ```bash
 pdm google-docs
 ```
-## Changing GDocs Link
+### Changing GDocs Link
 If an entrepreneur wants to change the Google Docs link, he needs to first create one and then update python script ```function/get_google_docs.py``` as seen in the following snippet.
 
 ![image](https://github.com/user-attachments/assets/db90ed85-ea81-4483-a709-0c7718abb8fa)
