@@ -1,9 +1,9 @@
 ## Contents
 
 - [Home](Home)
-- [Design documentation](Design-Documentation)
-- [Build documentation](Build-Documentation)
-- [Build and run the app](Build-and-Run-the-App)
-- [Firebase app database](Firebase-App-Database)
-- [User documentation - Admin/Entrepreneur-user](Admin-Documentation)
-- [User documentation - End-user](End-user-Documentation)
+- [Design documentation](Design-documentation)
+- [Build documentation](Build-documentation)
+- [Build and run the app](Build-and-run-the-app)
+- [Firebase app database](Firebase-app-database)
+- [User documentation - Admin/Entrepreneur-user](Admin-user-documentation)
+- [User documentation - End-user](End-user-documentation)
